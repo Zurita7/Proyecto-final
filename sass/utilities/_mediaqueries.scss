@@ -1,0 +1,151 @@
+$breakpoint-xl: 1200px;
+$breakpoint-lg: 900px;
+$breakpoint-md: 768px;
+$breakpoint-sm: 800px; // 50rem
+$breakpoint-xs: 650px; // 40.625rem
+$breakpoint-xxs: 48rem; // 768px
+
+/* ---------------- HEADER MEDIA QUERIES ---------------- */
+@media (max-width: $breakpoint-xl) {
+    .input-busqueda {
+        width: 18rem;
+    }
+}
+
+@media (max-width: $breakpoint-lg) {
+    .input-busqueda {
+        width: 15rem;
+    }
+
+    .header-parteuno h1 {
+        margin-right: 1rem;
+    }
+}
+
+@media (max-width: $breakpoint-md) {
+    .header-parteuno {
+        flex-direction: column;
+        height: auto;
+        padding: 1rem;
+
+        h1,
+        .Logo {
+            margin: 0 auto 0.5rem auto;
+            text-align: center;
+        }
+    }
+
+    .Logo {
+        width: 10rem;
+    }
+
+    .form-busqueda {
+        width: 100%;
+        margin: 0.5rem auto 0 auto;
+        justify-content: center;
+    }
+
+    .input-busqueda {
+        width: 70%;
+        margin: 0;
+    }
+
+    .header-partedos {
+        height: auto;
+
+        ul {
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding: 0.75rem;
+        }
+    }
+}
+
+/* ---------------- FOOTER MEDIA QUERIES ---------------- */
+@media (max-width: $breakpoint-xs) {
+    .footer {
+        flex-direction: column;
+        padding: 1.875rem 0.625rem;
+
+        >div {
+            margin-bottom: 1.5625rem;
+            min-width: 100%;
+        }
+    }
+
+    .contacto-info {
+        justify-content: center;
+    }
+}
+
+/* ---------------- MAIN INDEX / ARTICULOS MEDIA QUERIES ---------------- */
+@media (max-width: $breakpoint-xxs) {
+    .main-color {
+        height: auto;
+        padding: 1rem 0;
+
+        ul {
+            flex-direction: column;
+            gap: 0.75rem;
+            width: 90%;
+
+            li a {
+                width: 100%;
+                padding: 0.8rem 1rem;
+            }
+        }
+    }
+}
+
+@media (max-width: 62.5rem) {
+
+    // 1000px
+    .article {
+        justify-content: center;
+    }
+}
+
+@media (max-width: $breakpoint-xxs) {
+    .article {
+        margin: 1rem;
+    }
+
+    .articulo {
+        width: 95%;
+        max-width: 25rem;
+    }
+}
+
+/* ---------------- PRODUCTO DETALLE MAIN MEDIA QUERIES ---------------- */
+@media (max-width: $breakpoint-xxs) {
+    .main-producto {
+        flex-direction: column;
+        margin: 1.25rem;
+        gap: 1.25rem;
+
+        .info-producto h1 {
+            font-size: 2rem;
+        }
+    }
+}
+
+/* ---------------- COMPRA MAIN MEDIA QUERIES ---------------- */
+@media (max-width: 53.125rem) {
+
+    // 850px
+    .compra-main {
+        flex-direction: column;
+        margin: 1.25rem;
+        padding: 1.25rem;
+    }
+
+    .producto-info {
+        border-right: none;
+        border-bottom: 0.0625rem solid #eeeeee;
+        align-items: center;
+    }
+
+    .producto-imagen {
+        max-width: 12.5rem;
+    }
+}

@@ -1,0 +1,133 @@
+// Variables de color
+$color-primary: #5A3C94;
+$color-text: #333333;
+$color-light-text: #666666;
+$color-white: #fff;
+$color-dark: #1a1a1a;
+
+// Estilos de tipografía en general
+
+// En el footer
+.footer {
+    h2 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+        color: $color-white;
+    }
+
+    .contacto-info p {
+        font-size: 1.1rem;
+        margin: 0;
+        color: $color-white;
+        font-weight: 500;
+        text-align: left;
+    }
+}
+
+// En el MAIN INDEX / ARTICULOS
+.main-index section h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.75rem;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+.categoria-titulo {
+    color: $color-dark;
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    padding: 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+// En el articulo
+.articulo h2 {
+    font-size: 1.2rem;
+    margin-top: 0.75rem;
+    font-weight: 600;
+}
+
+// En PRODUCTO DETALLE MAIN
+.info-producto {
+    h1 {
+        font-size: 2.5rem;
+        color: $color-text;
+        font-weight: 700;
+        margin-bottom: 0.3125rem;
+        border-bottom: 0.125rem solid #eeeeee;
+        padding-bottom: 0.625rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        margin-bottom: 1.25rem;
+        font-weight: 500;
+    }
+}
+
+.opciones-detalle h3 {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.detalle-texto,
+.descripcion {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: $color-light-text;
+    margin-bottom: 0.9375rem;
+    text-align: left;
+    font-weight: 400;
+}
+
+.precio {
+    font-size: 2rem;
+    color: $color-primary;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+// En COMPRA MAIN
+.compra-titulo {
+    font-size: 1.1rem;
+    margin-bottom: 1.875rem;
+    font-weight: 500;
+}
+
+.producto-nombre {
+    font-size: 2rem;
+    color: $color-text;
+    font-weight: 600;
+    margin-top: 0.3125rem;
+    margin-bottom: 0.625rem;
+}
+
+.producto-precio {
+    font-size: 1.5rem;
+    color: $color-primary;
+    font-weight: 700;
+    border-top: 0.0625rem solid #dddddd;
+    padding-top: 0.625rem;
+    width: 100%;
+    text-align: left;
+}
+
+.formulario-compra {
+    h2 {
+        font-size: 1.4rem;
+        font-weight: 600;
+        border-top: 0.0625rem dashed #dddddd;
+        padding-top: 0.6rem;
+        margin-bottom: 0.3rem;
+    }
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.1rem;
+}

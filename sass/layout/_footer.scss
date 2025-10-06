@@ -1,0 +1,79 @@
+$color-tertiary: #9785B9;
+$color-primary: #5A3C94;
+$color-white: #ffffff;
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+    background-color: $color-tertiary;
+    display: flex;
+    justify-content: space-around;
+    padding: 2.5rem 2rem;
+    gap: 2rem;
+    color: $color-white;
+    flex-wrap: wrap;
+    text-align: center;
+
+    >div {
+        flex: 1;
+        min-width: 12.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        &:not(.metodos-pago) img {
+            width: 3.75rem;
+            height: 3.75rem;
+            margin: 0 0.5rem 0.625rem 0.5rem;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0 0 0.1875rem rgba(0, 0, 0, 0.4));
+
+            &:hover {
+                transform: scale(1.1);
+            }
+        }
+    }
+}
+
+.metodos-pago {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.625rem;
+        padding: 0.625rem 0;
+
+        img {
+            width: 4.0625rem;
+            height: 2.5rem;
+            background-color: $color-white;
+            border-radius: 0.25rem;
+            object-fit: contain;
+            padding: 0.1875rem;
+            margin: 0;
+            filter: none;
+            box-shadow: 0 0.0625rem 0.1875rem rgba(0, 0, 0, 0.2);
+        }
+    }
+}
+
+.contacto-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    margin-top: 0.3125rem;
+}
+
+.redes-sociales-container {
+    margin-bottom: 0.625rem;
+}
+
+.linea-debajo {
+    width: 100%;
+    height: 3rem;
+    background-color: $color-primary;
+}
